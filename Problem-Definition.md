@@ -27,7 +27,7 @@
 20 |   |   |   |   |  
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 
 Problem Definition Version 1.1
 --
@@ -38,8 +38,17 @@ Design a automata toy, which is automatic and portable.The toy must be user fri
 
 
 ### PROBLEM DEFINITION VERSION 1.2  
-Design a automata toy, which is automatic and portable.The toy must be user friendly. It should be safe to operate and should be perfect in all aspects like overall quality,appearence and visualization.The toy should look attractive and should not be complex. It should work on both battery and by charging.The automata toy must hold the viewers attention for atleast few minutes.The toy should have sensors,speakers and should entertain kids. It must be so efficient that it consumes less power. |   |   |   |   |  
+Design a automata toy, which is automatic and portable.The toy must be user friendly. It should be safe to operate and should be perfect in all aspects like overall quality,appearence and visualization.The toy should look attractive and should not be complex. It should work on both battery and by charging.The automata toy must hold the viewers attention for atleast few minutes.The toy should have sensors,speakers and should entertain kids. It must be so efficient that it consumes less power. 
+<html>
+<body>
 
+
+###    PROBLEM DEFINATION VERSION 1.3  
+Design a automata toy, which is automatic and portable.The toy must be user friendly. It should be safe to operate and should be perfect in all aspects like overall quality,appearence and visualization.The toy should look attractive and should not be complex. It should work on both battery and by charging.The automata toy must hold the viewers attention for atleast few minutes.The toy should have sensors,speakers and should entertain kids. It must be so efficient that it consumes less power.The maximum weight of the toy must be less than 2kg.The budget to build this model should not exceed Rs.4000 and it should work atleast 1hour.The length of the toy should be 1ft and it must work with 3 batteries. 
+
+<!--EndFragment-->
+</body>
+</html>
 <!--EndFragment-->
 </body>
 </html>
