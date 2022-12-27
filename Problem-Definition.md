@@ -25,7 +25,21 @@
 18 |   |   |   |   |  
 19 |   |   |   |   |  
 20 |   |   |   |   |  
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
+Problem Definition Version 1.1
+--
+Design a automata toy, which is automatic and portable.The toy must be user friendly. It should be safe to operate and should be perfect in all aspects like overall quality,appearence and visualization.The toy should look attractive and should not be complex. It should work on both battery and by charging.The automata toy must hold the viewers attention for atleast few minutes.
+
+
+
+
+
+<!--EndFragment-->
+</body>
+</html>
 <!--EndFragment-->
 </body>
 </html>
