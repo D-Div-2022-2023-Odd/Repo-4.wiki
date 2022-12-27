@@ -9,8 +9,9 @@ https://youtu.be/eCZhYuCK6W4
 |sl.no|components|
 |-----|----------|
 |1.|IR sensor|
-|2.||
+|2.|battery|
 |3.|Adapter|
-|4.||
+|4.|wood|
+|5.|electric engine|
 ### Reference
 www.printables.com
